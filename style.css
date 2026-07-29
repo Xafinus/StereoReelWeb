@@ -9,8 +9,15 @@ html {
 body {
     margin: 0;
     min-height: 100vh;
+
     background:
-        radial-gradient(circle at center top, #250308 0%, #080808 34%, #000 72%);
+        radial-gradient(
+            circle at center top,
+            #250308 0%,
+            #080808 34%,
+            #000000 72%
+        );
+
     color: #f4f4f4;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -20,9 +27,11 @@ body {
     width: min(900px, 90%);
     margin: 0 auto;
     padding: 70px 20px 60px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
     text-align: center;
 }
 
@@ -31,11 +40,18 @@ body {
     height: 112px;
     margin-bottom: 28px;
     border-radius: 50%;
+
     display: grid;
     place-items: center;
 
     background:
-        radial-gradient(circle, #ff6a6a 0%, #e00018 18%, #67000d 48%, #170003 72%);
+        radial-gradient(
+            circle,
+            #ff6a6a 0%,
+            #e00018 18%,
+            #67000d 48%,
+            #170003 72%
+        );
 
     box-shadow:
         0 0 15px rgba(255, 0, 30, 0.8),
@@ -51,7 +67,13 @@ body {
     border-radius: 50%;
 
     background:
-        radial-gradient(circle at 40% 35%, #ffffff 0%, #ffaaaa 12%, #ff001e 42%, #580008 100%);
+        radial-gradient(
+            circle at 40% 35%,
+            #ffffff 0%,
+            #ffaaaa 12%,
+            #ff001e 42%,
+            #580008 100%
+        );
 
     box-shadow:
         0 0 12px #ffffff,
@@ -60,6 +82,7 @@ body {
 
 h1 {
     margin: 0;
+
     font-size: clamp(3rem, 10vw, 6.4rem);
     font-weight: 700;
     letter-spacing: -4px;
@@ -75,6 +98,7 @@ h1 {
 
 .lema {
     margin: 10px 0 48px;
+
     color: #b8b8b8;
     font-size: 1.05rem;
     letter-spacing: 0.14em;
@@ -86,6 +110,7 @@ h1 {
 
 .mensaje p {
     margin: 5px 0;
+
     font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(1.8rem, 5vw, 3.1rem);
     line-height: 1.15;
@@ -127,6 +152,7 @@ h1 {
 
 .presentacion h2 {
     margin-bottom: 24px;
+
     font-size: clamp(1.8rem, 5vw, 2.8rem);
 }
 
@@ -139,6 +165,7 @@ h1 {
 .proximamente {
     margin-top: 70px;
     padding: 28px 40px;
+
     border-top: 1px solid #252525;
     border-bottom: 1px solid #252525;
 }
@@ -157,8 +184,11 @@ h1 {
 footer {
     min-height: 8vh;
     padding: 28px 20px;
+
     text-align: center;
+
     border-top: 1px solid #171717;
+
     color: #6f6f6f;
     font-size: 0.9rem;
 }
@@ -170,6 +200,129 @@ footer a {
 
 footer a:hover {
     color: #ffffff;
+}
+
+.email {
+    margin-top: 8px;
+
+    color: #ffffff;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Política de privacidad */
+
+.portada-politica {
+    width: min(900px, 92%);
+}
+
+.cabecera-politica {
+    width: 100%;
+    margin-bottom: 25px;
+
+    text-align: center;
+}
+
+.cabecera-politica h2 {
+    margin: 24px 0 12px;
+
+    font-size: clamp(1.8rem, 5vw, 2.7rem);
+}
+
+.actualizacion {
+    margin: 0;
+
+    color: #a9a9a9;
+    font-size: 0.95rem;
+}
+
+.politica {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+
+    text-align: left;
+}
+
+.politica h3 {
+    margin: 38px 0 14px;
+
+    color: #ffffff;
+    font-size: 1.3rem;
+    line-height: 1.35;
+}
+
+.politica p {
+    margin: 0 0 18px;
+
+    color: #c8c8c8;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    text-align: left;
+}
+
+.politica ul {
+    margin: 10px 0 26px;
+    padding-left: 26px;
+
+    text-align: left;
+}
+
+.politica li {
+    margin: 9px 0;
+    padding-left: 4px;
+
+    color: #c8c8c8;
+    font-size: 1.03rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.politica li::marker {
+    color: #e00018;
+}
+
+.enlace-email {
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 1px solid #e00018;
+}
+
+.enlace-email:hover {
+    color: #ff6a6a;
+}
+
+.contenedor-volver {
+    margin-top: 48px;
+    text-align: center;
+}
+
+.volver-inicio {
+    display: inline-block;
+    padding: 14px 28px;
+
+    border: 1px solid #e00018;
+    border-radius: 999px;
+
+    background: rgba(224, 0, 24, 0.08);
+    color: #ffffff;
+
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.15s ease;
+}
+
+.volver-inicio:hover {
+    background: rgba(224, 0, 24, 0.22);
+    box-shadow: 0 0 24px rgba(224, 0, 24, 0.35);
+    transform: translateY(-2px);
+}
+
+.volver-inicio:active {
+    transform: translateY(0);
 }
 
 @keyframes respirar {
@@ -186,8 +339,10 @@ footer a:hover {
 }
 
 @media (max-width: 600px) {
+
     .portada {
-        padding-top: 48px;
+        width: 94%;
+        padding: 48px 12px 45px;
     }
 
     .ojo {
@@ -210,10 +365,27 @@ footer a:hover {
     .proximamente {
         padding: 24px 18px;
     }
-}
-.email{
-    color:#ffffff;
-    font-size:1rem;
-    letter-spacing:0.5px;
-    margin-top:8px;
+
+    .cabecera-politica h2 {
+        margin-top: 18px;
+    }
+
+    .politica h3 {
+        margin-top: 30px;
+        font-size: 1.15rem;
+    }
+
+    .politica p {
+        font-size: 0.98rem;
+        line-height: 1.65;
+    }
+
+    .politica li {
+        font-size: 0.96rem;
+        line-height: 1.55;
+    }
+
+    .politica ul {
+        padding-left: 22px;
+    }
 }
