@@ -389,3 +389,182 @@ footer a:hover {
         padding-left: 22px;
     }
 }
+/* Invitación a la prueba cerrada */
+
+.testers-invitacion {
+    width: min(680px, 100%);
+    margin-top: 62px;
+    padding: 42px 34px;
+
+    border: 1px solid #2b1014;
+    border-radius: 24px;
+
+    background: linear-gradient(145deg, rgba(224, 0, 24, 0.10), rgba(255, 255, 255, 0.025));
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+}
+
+.etiqueta-seccion {
+    margin: 0 0 14px;
+
+    color: #ff5265;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+}
+
+.testers-invitacion h2 {
+    margin: 0 0 20px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.1;
+}
+
+.testers-invitacion p:not(.etiqueta-seccion) {
+    margin: 10px auto;
+
+    color: #c8c8c8;
+    font-size: 1.08rem;
+    line-height: 1.7;
+}
+
+.boton-testers {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 16px 28px;
+
+    border: 1px solid #e00018;
+    border-radius: 999px;
+
+    background: #e00018;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+
+    box-shadow: 0 0 26px rgba(224, 0, 24, 0.28);
+    transition: transform 0.15s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.boton-testers:hover {
+    background: #ff1730;
+    box-shadow: 0 0 34px rgba(224, 0, 24, 0.48);
+    transform: translateY(-2px);
+}
+
+/* Página de testers */
+
+.portada-testers {
+    width: min(980px, 94%);
+    padding-top: 42px;
+}
+
+.marca-mini {
+    margin-bottom: 40px;
+
+    font-size: clamp(2rem, 7vw, 3.6rem);
+    font-weight: 700;
+    letter-spacing: -2px;
+    text-decoration: none;
+}
+
+.cabecera-testers {
+    width: min(760px, 100%);
+}
+
+.cabecera-testers h1 {
+    margin: 0 0 24px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.35rem, 7vw, 4.7rem);
+    line-height: 1.05;
+    letter-spacing: -2px;
+}
+
+.intro-testers {
+    margin: 0 auto;
+
+    color: #c8c8c8;
+    font-size: 1.12rem;
+    line-height: 1.75;
+}
+
+.nota-testers {
+    margin: 28px auto 34px;
+    padding: 18px 20px;
+
+    border-left: 3px solid #e00018;
+    border-radius: 0 12px 12px 0;
+
+    background: rgba(224, 0, 24, 0.08);
+    color: #cfcfcf;
+    line-height: 1.55;
+    text-align: left;
+}
+
+.nota-testers strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #ffffff;
+}
+
+.contenedor-formulario {
+    width: min(820px, 100%);
+    min-height: 850px;
+    overflow: hidden;
+
+    border: 1px solid #2a2a2a;
+    border-radius: 22px;
+
+    background: #f0ebf8;
+    box-shadow: 0 22px 70px rgba(0, 0, 0, 0.42);
+}
+
+.formulario-google {
+    display: block;
+    width: 100%;
+    height: 1100px;
+
+    border: 0;
+}
+
+.alternativa-formulario {
+    margin: 20px 0 10px;
+
+    color: #777777;
+    font-size: 0.9rem;
+}
+
+.alternativa-formulario a,
+.volver-inicio {
+    color: #c8c8c8;
+}
+
+.alternativa-formulario a:hover,
+.volver-inicio:hover {
+    color: #ffffff;
+}
+
+.volver-inicio {
+    margin-top: 22px;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .portada {
+        width: 94%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .testers-invitacion {
+        padding: 34px 22px;
+    }
+
+    .contenedor-formulario {
+        border-radius: 14px;
+    }
+
+    .formulario-google {
+        height: 1220px;
+    }
+}
