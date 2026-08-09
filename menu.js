@@ -1,0 +1,11 @@
+(()=>{
+ const body=document.body;
+ const btn=document.createElement('button'); btn.className='sr-menu-btn'; btn.setAttribute('aria-label','Abrir menú'); btn.setAttribute('aria-expanded','false'); btn.innerHTML='<span></span><span></span><span></span>';
+ const overlay=document.createElement('div'); overlay.className='sr-menu-overlay';
+ const isMarilyn=location.pathname.endsWith('marilyn.html'), isManual=false;
+ overlay.innerHTML=`<aside class="sr-menu-panel" aria-label="Navegación principal"><div class="sr-menu-brand">Stereo<strong>Reel</strong></div><p class="sr-menu-tag">Sonido · Historias · Memoria</p><nav class="sr-menu-nav"><a href="index.html"><span>Inicio</span><small>HOME</small></a><a href="docs/Manual_StereoReel.pdf"><span>Manual de uso</span><small>GUÍA</small></a><a href="yesterday.html"><span>Yesterday</span><small>HISTORIA 01</small></a><a href="marilyn.html"><span>Marilyn · Una mente por descubrir</span><small>VIDA 01</small></a>${isMarilyn?'<a href="marilyn.html#peliculas"><span>Marilyn en el cine</span><small>PELÍCULAS</small></a>':''}</nav>${isManual?'<p class="sr-menu-section">Manual · ir a</p><nav class="sr-menu-sub"><a href="#p1">01 · Pantalla principal</a><a href="#p2">02 · Grabar audio</a><a href="#p3">03 · Reproducir y seleccionar</a><a href="#p4">04 · Biblioteca</a><a href="#p5">05 · Selección múltiple</a><a href="#p6">06 · Papelera</a></nav>':''}${isMarilyn?'<p class="sr-menu-section">Marilyn · ir a</p><nav class="sr-menu-sub"><a href="#inicio">Inicio</a><a href="#e01">Norma Jeane</a><a href="#investigacion">La investigación</a><a href="#peliculas">Películas esenciales</a></nav>':''}</aside>`;
+ const close=()=>{overlay.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Abrir menú')};
+ const open=()=>{overlay.classList.add('open');btn.setAttribute('aria-expanded','true');btn.setAttribute('aria-label','Cerrar menú')};
+ btn.addEventListener('click',()=>overlay.classList.contains('open')?close():open()); overlay.addEventListener('click',e=>{if(e.target===overlay)close()}); overlay.querySelectorAll('a').forEach(a=>a.addEventListener('click',close)); document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ body.append(overlay,btn);
+})();

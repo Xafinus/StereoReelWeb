@@ -1,0 +1,108 @@
+:root{--r:#e00018;--bl:#f4f0eb;--g:#aaa6a1}.pagina-marilyn{margin:0;background:#000;color:var(--bl);font-family:Arial,Helvetica,sans-serif}.pagina-marilyn *{box-sizing:border-box}.barra-marilyn{position:fixed;z-index:50;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,5vw,70px);background:linear-gradient(#000c,transparent);pointer-events:none}.barra-marilyn a,.barra-marilyn button{pointer-events:auto}.marca-marilyn{color:#fff;text-decoration:none;font-size:1.3rem;font-weight:700;letter-spacing:-.06em}.marca-marilyn strong,.footer-marilyn strong{color:var(--r)}.nav-texto{border:0;background:none;color:#bbb;text-decoration:none;text-transform:uppercase;font-size:.75rem;letter-spacing:.12em;margin-left:20px;cursor:pointer}.progreso{position:fixed;z-index:60;top:0;left:0;width:100%;height:2px;background:#222}.progreso span{display:block;height:100%;width:0;background:var(--r)}.escena{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:100px 7vw}.hero-marilyn{place-items:end start;padding:0}.hero-marilyn>img,.foto>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-marilyn>img{object-position:center 28%;filter:grayscale(1) contrast(1.08) brightness(.62)}.velo{position:absolute;inset:0;background:linear-gradient(90deg,#000e 0,#0008 45%,#0002 75%),linear-gradient(0deg,#000 0,transparent 45%)}.contenido-hero{position:relative;z-index:2;width:min(1100px,88%);margin:0 auto 10vh}.serie,.fecha,.modal-etiqueta{color:var(--r);font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.contenido-hero h1{font:400 clamp(5rem,16vw,12rem)/.78 Georgia,serif;letter-spacing:-.07em;margin:.15em 0 0}.subtitulo{font:italic clamp(1.4rem,4vw,2.5rem) Georgia,serif;color:#ddd;margin:30px 0 55px}.apertura{max-width:720px;border-left:2px solid var(--r);padding-left:22px;font:clamp(1.3rem,3vw,2.1rem)/1.45 Georgia,serif}.continuar{display:inline-block;margin-top:38px;color:#fff;text-decoration:none;border:1px solid #555;border-radius:99px;padding:13px 20px}.texto{background:radial-gradient(circle at 75% 30%,#151515 0,#050505 38%,#000 70%)}.caja{width:min(760px,90%)}.caja.ancha{width:min(930px,92%)}.caja h2,.pie h2,.negro h2,.final h2{font:400 clamp(2.8rem,7vw,6.2rem)/1 Georgia,serif;letter-spacing:-.045em;margin:16px 0 38px}.caja p,.pie p,.final p{font:clamp(1.15rem,2.2vw,1.45rem)/1.8 Georgia,serif;color:#bbb}.caja strong{color:#fff}.info{display:inline-block;margin:20px 8px 0 0;padding:12px 17px;border:1px solid #444;border-radius:99px;background:#090909;color:#eee;cursor:pointer;font-size:.88rem;transition:.2s}.info:hover{border-color:var(--r);background:#170004}.foto{place-items:end start;padding:0}.foto>img{filter:grayscale(1) contrast(1.08) brightness(.62)}.foto:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 0,#000a 35%,transparent 70%)}.pie{position:relative;z-index:2;width:min(900px,86%);margin:0 auto 9vh}.pie p{max-width:720px;color:#ddd}.interludio{background:radial-gradient(circle,#320008 0,#090001 35%,#000 70%);text-align:center}.interludio p{margin:.2em;font:clamp(2.4rem,6vw,6rem)/1.1 Georgia,serif}.interludio p:last-child{color:#aaa;font-style:italic}.noche{background:radial-gradient(circle at 50% 20%,#14202c 0,#070b10 35%,#000 75%)}.negro{text-align:center;background:#000}.negro h2{font-size:clamp(3.3rem,9vw,8rem)}.negro p{font:1.25rem/1.7 Georgia,serif;color:#aaa}.negro .grande{font-size:clamp(2rem,5vw,4rem);color:#fff}.investigacion{background:linear-gradient(135deg,#090909,#020202)}.veredicto{background:#070707}.niveles{display:flex;gap:10px;flex-wrap:wrap;margin:35px 0}.nivel{font-weight:700;letter-spacing:.08em}.hecho{border-color:#5b8c66}.discutido{border-color:#a88943}.espec{border-color:#8b3d46}.cierre-invest{border-left:2px solid var(--r);padding-left:25px;color:#eee!important}.final{text-align:center;background:radial-gradient(circle at center,#1d1d1d,#050505 45%,#000 72%)}.final>div{width:min(850px,90%)}.final .ultima-frase{margin-top:45px;color:#fff;font-size:clamp(1.7rem,4vw,3rem);line-height:1.35}.modal{position:fixed;z-index:100;inset:0;display:none;align-items:center;justify-content:center;padding:24px}.modal.abierto{display:flex}.modal-fondo{position:absolute;inset:0;background:#000d;backdrop-filter:blur(7px)}.modal-tarjeta{position:relative;z-index:2;width:min(760px,100%);max-height:84vh;overflow:auto;padding:clamp(28px,5vw,55px);border:1px solid #333;background:#0b0b0b;box-shadow:0 30px 100px #000}.modal-tarjeta h2{font:400 clamp(2rem,5vw,3.8rem)/1.08 Georgia,serif;margin:12px 35px 25px 0}.modal-tarjeta p{color:#c2beb9;font:1.06rem/1.75 Georgia,serif}.modal-tarjeta strong{color:#fff}.cerrar{position:absolute;right:18px;top:15px;border:0;background:none;color:#aaa;font-size:2.2rem;cursor:pointer}.modal-fuente{margin-top:30px!important;padding-top:18px;border-top:1px solid #2d2d2d;color:#777!important;font: .78rem/1.6 Arial,sans-serif!important}.indice-tarjeta nav{display:grid}.indice-tarjeta nav a{padding:16px 0;border-bottom:1px solid #222;color:#ddd;text-decoration:none;font:1.3rem Georgia,serif}.footer-marilyn{padding:70px 8vw;text-align:center;border-top:1px solid #222;color:#666}.footer-marilyn a{color:#fff;text-decoration:none;font-weight:700;font-size:1.4rem}@media(max-width:650px){.escena{padding:90px 6vw}.contenido-hero{margin-bottom:8vh}.hero-marilyn>img{object-position:58% center}.foto>img{object-position:center}.nav-texto{margin-left:10px}.barra-marilyn{padding:17px}.modal{padding:12px}.modal-tarjeta{max-height:90vh}.interludio{padding-left:5vw;padding-right:5vw}}
+
+/* V2: fotografías por capítulo y filmografía */
+.con-retrato{position:relative;overflow:hidden}.retrato-escena{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%;opacity:.28;filter:grayscale(25%)}.retrato-velo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.93) 0%,rgba(0,0,0,.72) 52%,rgba(0,0,0,.38) 100%)}.con-retrato .caja{position:relative;z-index:2}.peliculas{min-height:auto;padding:8rem 5vw;background:#080808}.film-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:2.5rem}.film-card{text-align:left;background:#121212;border:1px solid #333;border-radius:18px;padding:1.3rem;color:#eee;cursor:pointer;transition:.2s}.film-card:hover{transform:translateY(-3px);border-color:#c8a86b}.film-card span{display:block;color:#c8a86b;font-size:.8rem;letter-spacing:.15em}.film-card strong{display:block;font-size:1.15rem;margin:.35rem 0}.film-card em{font-style:normal;color:#aaa;line-height:1.45;font-size:.9rem}@media(max-width:700px){.retrato-velo{background:rgba(0,0,0,.72)}.retrato-escena{opacity:.32}.peliculas{padding:6rem 1.2rem}}
+
+/* Fotografías locales: evita depender de enlaces externos y garantiza que se vean al abrir la web localmente. */
+.pagina-marilyn .escena.con-retrato { position: relative; overflow: hidden; }
+.pagina-marilyn .escena.con-retrato > .retrato-escena,
+.pagina-marilyn .escena.con-retrato > .imagen-seccion {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  z-index: 0;
+  opacity: .46;
+}
+.pagina-marilyn .escena.con-retrato > .retrato-velo {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.72) 48%, rgba(0,0,0,.28) 100%);
+  pointer-events: none;
+}
+.pagina-marilyn .escena.con-retrato > :not(.retrato-escena):not(.imagen-seccion):not(.retrato-velo) { position: relative; z-index: 2; }
+.pagina-marilyn .hero-marilyn > img,
+.pagina-marilyn .escena.foto > img { object-fit: cover; object-position: center 25%; }
+.creditos-fotos { max-width: 980px; margin: 0 auto; padding: 48px 24px; color: rgba(255,255,255,.72); }
+.creditos-fotos h2 { color: #fff; margin-bottom: 12px; }
+.creditos-fotos p { max-width: 760px; line-height: 1.7; }
+@media (max-width: 700px) {
+  .pagina-marilyn .escena.con-retrato > .retrato-escena,
+  .pagina-marilyn .escena.con-retrato > .imagen-seccion { opacity: .34; object-position: center 20%; }
+  .pagina-marilyn .escena.con-retrato > .retrato-velo { background: linear-gradient(180deg, rgba(0,0,0,.30) 0%, rgba(0,0,0,.82) 58%, rgba(0,0,0,.96) 100%); }
+}
+
+/* --- Edición 2026 · dirección visual inspirada en revista cinematográfica --- */
+:root{--mm-red:#c52228;--mm-cream:#f3ecdf;--mm-ink:#111;--mm-gold:#bd9658}
+.pagina-marilyn{background:#080808;color:#f5f2ec}
+.barra-marilyn{background:rgba(0,0,0,.94);border-bottom:1px solid rgba(255,255,255,.08)}
+.marca-marilyn{letter-spacing:.18em}.marca-marilyn strong{color:var(--mm-red)}
+.hero-marilyn{min-height:82vh;display:grid;grid-template-columns:minmax(320px,42%) 1fr;background:#111;overflow:hidden;padding:0!important}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(3rem,7vw,7rem);position:relative;z-index:2;background:linear-gradient(90deg,#111 75%,rgba(17,17,17,.8) 90%,transparent)}
+.hero-copy .serie{font-size:.72rem;letter-spacing:.18em;color:#c8c1b6;margin-bottom:1.25rem}
+.hero-copy h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(4.5rem,8vw,9rem);font-weight:400;line-height:.82;margin:0;color:#fff;letter-spacing:-.05em}
+.hero-copy .subtitulo{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2rem,3.4vw,4rem);font-style:italic;margin:.35rem 0 0;color:#f0e9df}
+.trazo-rojo{display:block;width:72px;height:2px;background:var(--mm-red);margin:2rem 0 1.5rem}
+.hero-copy .apertura{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.05rem,1.5vw,1.45rem);line-height:1.55;color:#e9e3da;margin:0 0 2rem}
+.hero-copy .continuar{align-self:flex-start;background:var(--mm-red);border:1px solid var(--mm-red);color:#fff;padding:.85rem 1.25rem;border-radius:3px;text-decoration:none;font-weight:600;transition:.2s ease}
+.hero-copy .continuar:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.hero-foto{margin:0;position:relative;min-height:82vh;background:#181818}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;filter:contrast(1.04)}
+.hero-foto:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,.4),transparent 22%)}
+.hero-foto figcaption{position:absolute;z-index:2;right:1.1rem;bottom:1rem;background:rgba(0,0,0,.62);padding:.45rem .65rem;font-size:.72rem;color:#ddd;letter-spacing:.03em}
+
+.icono-pop{background:var(--mm-cream);color:var(--mm-ink);display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(2rem,5vw,5rem);align-items:center;padding:clamp(3rem,7vw,7rem)!important;min-height:auto!important}
+.icono-pop .fecha{color:var(--mm-red);font-weight:700;letter-spacing:.12em}
+.icono-pop h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.8rem,5vw,5.7rem);font-weight:400;line-height:.95;margin:.5rem 0 1.5rem}
+.icono-pop p{font-size:1.05rem;line-height:1.7;max-width:44rem}
+.icono-pop .nota-editorial{font-size:.83rem;color:#655f58;border-left:2px solid var(--mm-red);padding-left:1rem;margin-top:1.3rem}
+.salto-cine{display:inline-block;margin-top:1.3rem;color:var(--mm-red);text-decoration:none;font-weight:700}
+.icono-mosaico{display:grid;grid-template-columns:1.12fr .88fr;grid-template-rows:auto auto;gap:14px}
+.pop-card{margin:0;position:relative;overflow:hidden;min-height:260px;background:#222}
+.pop-card:first-child{grid-row:1/3;min-height:560px}
+.pop-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease,filter .45s ease}
+.pop-card:hover img{transform:scale(1.025)}
+.pop-red img{filter:sepia(.16) saturate(.9) contrast(1.06)}
+.pop-cream img{filter:sepia(.22) saturate(.75) contrast(1.05)}
+.pop-gold img{filter:sepia(.45) saturate(.85) contrast(1.05)}
+.pop-card:after{content:"";position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(transparent,rgba(0,0,0,.78));pointer-events:none}
+.pop-card figcaption{position:absolute;z-index:2;left:1rem;right:1rem;bottom:.9rem;color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:1rem}
+
+.filmografia{background:var(--mm-cream)!important;color:#171513!important;padding:clamp(3rem,6vw,6rem)!important}
+.filmografia h2,.filmografia h3{font-family:Georgia,'Times New Roman',serif;color:#171513!important}
+.filmografia .fecha{color:var(--mm-red)!important}
+.film-grid{gap:14px!important}
+.film-card{background:#faf7f1!important;color:#171513!important;border:1px solid rgba(60,40,25,.16)!important;border-radius:8px!important;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.09)!important;transition:.22s ease!important}
+.film-card:hover{transform:translateY(-4px)!important;box-shadow:0 10px 24px rgba(0,0,0,.15)!important;border-color:rgba(197,34,40,.45)!important}
+.film-card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:grayscale(.05) contrast(1.03)}
+.film-card:nth-child(3n+1) img{filter:sepia(.18) saturate(.85) contrast(1.04)}
+.film-card:nth-child(3n+2) img{filter:sepia(.32) saturate(.75) contrast(1.04)}
+.film-card:nth-child(3n) img{filter:grayscale(.15) contrast(1.06)}
+
+@media(max-width:850px){
+ .hero-marilyn{grid-template-columns:1fr;min-height:auto}.hero-copy{padding:5rem 1.35rem 2.2rem;background:#111}.hero-copy h1{font-size:4.6rem}.hero-foto{min-height:58vh}.hero-foto:after{background:linear-gradient(180deg,rgba(17,17,17,.45),transparent 20%)}
+ .icono-pop{grid-template-columns:1fr;padding:3rem 1.2rem!important}.icono-mosaico{grid-template-columns:1fr 1fr}.pop-card:first-child{grid-column:1/3;grid-row:auto;min-height:430px}.pop-card{min-height:220px}
+}
+@media(max-width:520px){.icono-mosaico{grid-template-columns:1fr}.pop-card:first-child{grid-column:auto;min-height:390px}.pop-card{min-height:280px}.hero-foto{min-height:52vh}.hero-copy .subtitulo{font-size:2rem}}
+.film-card{padding:0!important;text-align:left!important;display:flex!important;flex-direction:column!important}
+.film-card span,.film-card strong,.film-card em{display:block;padding-left:1rem;padding-right:1rem}
+.film-card span{padding-top:.9rem;color:var(--mm-red)!important;font-weight:700!important}
+.film-card strong{font-family:Georgia,'Times New Roman',serif;font-size:1.02rem;padding-top:.25rem;color:#171513!important}
+.film-card em{font-style:normal!important;font-size:.82rem;line-height:1.45;color:#665f58!important;padding-top:.45rem;padding-bottom:1.1rem}
+.escena.peliculas.con-retrato>.retrato-escena,.escena.peliculas.con-retrato>.retrato-velo{display:none!important}
+.escena.peliculas.con-retrato>.caja{position:relative!important;z-index:2!important;background:transparent!important;max-width:1280px!important;margin:auto!important;color:#171513!important}
+.escena.peliculas.con-retrato>.caja p{color:#514b45!important}
+/* === Marilyn · estructura definitiva 2026-08-09 === */
+.pagina-marilyn{background:#080808;color:#f7f2e9}
+.mm-topbar{height:58px;background:#050505;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:5000;border-bottom:1px solid #171717}
+.mm-wordmark{text-decoration:none;letter-spacing:.17em;font:600 1.55rem Arial,sans-serif;color:#fff}.mm-wordmark strong{color:#e3262e;font-weight:600}.mm-definitive-hero{position:relative;min-height:440px;overflow:hidden;background:#101010;display:block!important}
+.mm-hero-bg{position:absolute;inset:0 0 0 39%;overflow:hidden}.mm-hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:saturate(.96) contrast(1.02)}
+.mm-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#111 0%,rgba(17,17,17,.97) 28%,rgba(17,17,17,.58) 48%,rgba(17,17,17,.06) 72%)}
+.mm-hero-copy{position:relative;z-index:2;width:min(560px,45%);padding:42px 0 46px max(54px,6vw);box-sizing:border-box}.mm-hero-copy h1{font-family:Georgia,serif;font-size:5.3rem;line-height:.9;margin:0;color:#fff;font-weight:400}.mm-subtitle{font-family:Georgia,serif;font-style:italic;font-size:2.45rem;margin:12px 0 22px}.mm-rule{display:block;width:68px;height:2px;background:#d9272e;margin:0 0 20px}.mm-intro{font:1.28rem/1.45 Georgia,serif;color:#eee;margin:0 0 30px}.mm-start{display:inline-block;background:#d9272e;color:#fff;text-decoration:none;padding:13px 24px;border-radius:3px;font:1.05rem Arial,sans-serif}.mm-hero-copy small{display:block;color:#aaa;margin-top:13px;font-size:.72rem}
+.mm-cinema{background:#f3eee5;color:#111;padding:14px 30px 28px}.mm-cinema-head{text-align:center}.mm-cinema-head span{color:#c9232b;font-size:1.55rem}.mm-cinema-head h2{font:400 1.85rem Georgia,serif;letter-spacing:.04em;margin:0}.mm-cinema-head p{font:400 .82rem Georgia,serif;color:#b52228;margin:2px 0 10px}.mm-film-strip{display:grid;grid-template-columns:repeat(10,minmax(90px,1fr));gap:10px;max-width:1240px;margin:auto}.mm-film-card{appearance:none;border:0;background:#f8f5ef;color:#111;padding:0 0 14px;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.18);cursor:pointer;min-width:0}.mm-film-card img{width:100%;height:185px;object-fit:cover;display:block}.mm-film-card span{display:block;color:#b52329;font:1.15rem Georgia,serif;margin-top:8px}.mm-film-card strong{display:block;font:700 .82rem/1.15 Arial,sans-serif;padding:0 6px;min-height:38px}.mm-film-card em{display:block;font:400 .8rem Georgia,serif;margin-top:4px}.mm-film-card:hover{transform:translateY(-3px);transition:.2s}.mm-film-note{text-align:center;color:#6e655d;font-size:.78rem;margin:14px 0 0}.mm-quote{background:#030303;color:#eee;text-align:center;padding:18px 28px 22px;position:relative}.mm-quote blockquote{font:italic 1.1rem Georgia,serif;margin:0 auto 5px;max-width:780px}.mm-quote p{color:#d9272e;margin:0}.mm-signature{position:absolute;right:7%;top:12px;font:italic 2rem 'Brush Script MT',cursive;color:#fff;transform:rotate(-4deg)}
+.creditos-fotos{background:#0b0b0b!important}.footer-marilyn{background:#050505!important}
+@media(max-width:1000px){.mm-film-strip{grid-template-columns:repeat(5,1fr)}.mm-hero-copy h1{font-size:4.3rem}.mm-subtitle{font-size:2rem}.mm-signature{position:static;margin-top:10px}}
+@media(max-width:700px){.mm-topbar{height:54px}.mm-definitive-hero{min-height:640px}.mm-hero-bg{inset:0}.mm-hero-bg img{object-position:62% center}.mm-hero-shade{background:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.38) 42%,#111 72%,#111 100%)}.mm-hero-copy{width:auto;padding:330px 24px 34px}.mm-hero-copy h1{font-size:3.7rem}.mm-subtitle{font-size:1.75rem}.mm-intro{font-size:1.05rem}.mm-cinema{padding:18px 14px 24px}.mm-film-strip{grid-template-columns:repeat(2,1fr);gap:12px}.mm-film-card img{height:220px}}
